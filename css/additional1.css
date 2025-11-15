@@ -1,0 +1,302 @@
+/*
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+                                       HEADER STYLE
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+*/
+/* sticky header css start */
+
+ 
+.header {
+	background: #eee;
+	width: 100%;
+	transition: all .5s;
+	z-index: 100;
+}
+
+.sticky {
+	position: fixed !important;
+	top: 0;
+	left: 0;
+}
+
+header .header ~ .header {
+	position: absolute !important;
+	visibility: hidden;
+	top: auto;
+	left: 0;
+}
+
+header .header ~.header.sticky {
+	position: relative !important;
+}
+
+/* sticky header css end */      
+.navBox {
+	text-align: right;
+}
+.navBox ul li {
+	display: inline-block;
+	vertical-align: top;
+    margin-left: 20px;
+    position: relative;
+}
+.navBox ul li:first-child {
+	margin-left: 0;
+}
+.navBox .current-menu-parent .indicator-box a,.navBox ul li.current-menu-item>a,.navBox .current-menu-parent li.current-menu-item>a,
+.navBox .current-menu-item .indicator-box a,.navBox ul li ul li a:hover {
+    color: yellow;
+}
+.navBox ul li .indicator:after, .navBox ul li .indicator:before {
+    transform: rotate(135deg);
+    background: #128bab;
+    height: 3px;
+    width: 10px;
+    display: block;
+    content: '';
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+    -o-transition: all 0.5s;
+    transition: all 0.5s;
+}
+.navBox ul li .indicator:after {
+    left: 6px;
+    transform: rotate(50deg);
+}
+.navBox ul li .indicator {
+    position: relative;
+    cursor: pointer;
+    width: 24px;
+    height: 20px;
+    display: inline-block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+                                       ADDITIONAL 1 STYLE --- MAIN CSS START
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+                                   ADDITIONAL 1 STYLE --- RESPONSIVE CSS START
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 
+sm .container {max-width: 540px;}
+md .container {max-width: 720px;} 
+lg .container {max-width: 960px;} 
+xl .container {max-width: 1140px;} 
+xxl .container {max-width: 1320px;} 
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+*/
+
+/* Laptop screen */
+@media (min-width: 992px) {
+	.navBox ul li ul {
+		background-color: #128bab;
+		width: 180px;
+		position: absolute;
+		top: 27px;
+		left: 0;
+		transition: all .5s;
+		visibility: hidden;
+		opacity: 0;
+	}
+	.navBox ul li:hover ul {
+		z-index: 9;
+		visibility: visible;
+		opacity: 1;
+	}
+	.navBox ul.nav-menu li ul li a {
+	    display: block;
+	    color: #ffffff;
+	    padding: 5px 10px;
+	    text-align: left;
+	    line-height: 26px;
+	}
+	.navBox ul.nav-menu li a:hover {
+         color: yellow;
+	}
+	.navBox ul li.current-menu-parent ul li.current-menu-item>a,
+	.navBox ul.nav-menu li ul li a:hover {
+	    background: #88d14f;
+	    color: #ffffff;	
+	}
+	.navBox ul.nav-menu li ul li {
+		display: block;
+		margin: 0;
+	}	
+}
+
+/* Laptop screen */
+@media (min-width: 992px) and (max-width: 1440px) { 
+
+	
+}
+/* Landscape phones and down */
+@media (max-width: 991px) { 
+
+	.navbar-toggler {
+		/* background: #000000; */
+	}
+
+	.navbar-toggler .navbar-toggler-icon {
+		background: #ffffff;
+	}
+	.menu-active .navbar-toggler {
+	    z-index: 999;
+	    position: fixed;
+	    right: 33px;
+	    top: 21px;
+	   /* background: #ffffff;*/
+	}
+	.menu-active header .header ~ .header {
+		display: none;
+	}
+	.menu-active .navBox {
+		opacity: 1;
+		visibility: visible; 
+	} 
+	.navBox {
+		position: fixed;
+		top: 0;
+		right: 0px;
+		height: 100vh;
+		margin-top: 0;
+		overflow-x: hidden;
+		max-height: 100%;
+		opacity: 0;
+		visibility: hidden;
+		z-index: 9;
+		width: 100%;
+		max-width: 100%;
+		transition: all .5s;
+		transform: inherit;
+		overflow-y: auto;
+		flex-basis: inherit;
+		z-index: 99;
+		background: #000000;
+		    text-align: left;
+	}
+	.navBox ul.nav-menu li {
+	    display: block;
+	    vertical-align: top;
+	    margin-left: 0;
+	    position: static;
+	    text-align: left;
+	    margin-bottom: 10px;
+	}
+	.navBox ul.nav-menu li a {
+		color: #ffffff;
+	}
+	.navBox ul.nav-menu li:last-child {
+		margin-bottom: 0;
+	}
+	.navBox .boxInner {
+		padding: 60px 10px 30px;
+	}
+	
+	.navBox ul li .indicator:after, .navBox ul li .indicator:before {
+	    background: #fff;
+	}
+	.navBox ul li .child-active .indicator:before {
+	    transform: rotate(52deg);
+	}
+	.navBox ul li .child-active .indicator:after {
+	    transform: rotate(130deg);
+	}
+	.navBox ul li .child-active ~ ul {
+	    margin-top: 10px;
+	    max-height: 900px;
+	    opacity: 1;
+	    visibility: visible;
+	} 
+	.navBox ul li ul {
+	    opacity: 0;
+	    visibility: hidden;
+	    height: auto;
+	    max-height: 0px;
+	    transition: all 1s;
+	}
+    .navBox ul li a:hover,
+	.navBox ul li.current-menu-parent li.current-menu-item a,
+	.navBox ul .current-menu-parent .indicator-box a,
+	.navBox ul li.current-menu-item > a,
+    .navBox ul li.current-menu-item .indicator-box a {
+		color: #88d14f;
+	}
+}
+   
+/* Portrait tablet to landscape and desktop */
+@media (min-width: 768px) and (max-width: 991px) { 
+	
+	
+
+}
+
+     
+/* Landscape phone to portrait tablet */
+@media (min-width: 576px) and (max-width: 767px) { 
+	
+}
+
+/* Landscape phones and down */
+@media (max-width: 767px) { 
+
+	
+
+}
+     
+/* Landscape phones and down */
+@media (max-width: 575px) { 
+
+	
+}

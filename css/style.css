@@ -1,0 +1,247 @@
+/*
+Theme Name: Flywheel Theme
+Theme URI: https://polishyourimage.com/
+Description: Fly
+Version: 7.0
+Author: PYI
+Author URI: https://polishyourimage.com/
+Tags: Flywheel Theme
+*/
+
+/*Begin General*/
+
+
+body, html, ul {
+	margin: 0px;
+ 	padding: 0px;
+}
+
+body {
+	font-family: 'Roboto-Regular';
+	font-size: 18px;
+	word-wrap: break-word;
+	overflow-x: hidden;
+	color: #666666;
+}
+
+.wrapperOuter {
+    overflow: hidden;
+}
+
+b, strong {
+	font-family: 'Roboto-Bold';
+}
+
+a {
+	text-decoration:none;
+	-webkit-transition: all 0.5s;
+	-moz-transition: all 0.5s;
+	-o-transition: all 0.5s;
+	transition: all 0.5s;
+	outline:0!important;
+	color: #128bab;
+}
+
+a:hover {
+	color: #88d14f;
+}
+
+::selection {
+   color: #fff; 
+   background: #007391 !important;
+}
+
+* { 
+	outline:none!important;
+}
+
+
+h1,h2,h3,h4,h5,h6 {
+	margin-top:0;
+	font-family: 'Roboto-Medium';
+	font-weight: normal;
+	margin-bottom: 10px; 
+	color: #128bab;
+}
+
+h1 {
+	font-size: 77.77px;
+}
+
+h2 {
+	font-size: 60px;
+}
+
+h3 {
+	font-size: 45px;
+}
+
+h4 {
+	font-size: 35px;
+}
+
+h5 {
+	font-size: 25px;
+}
+
+h6 {
+	font-size: 18px;
+}
+
+ul {
+	list-style:disc;
+	list-style-position:inside;
+	margin:0;
+	padding:0;
+}
+
+ol {
+	list-style:decimal;
+	list-style-position:inside;
+	margin:0;
+	padding:0;
+}
+
+ol li,ul li {
+	margin:0;
+	padding:0;
+	list-style: none;
+}
+
+p {
+	padding-bottom: 20px;
+	margin: 0;
+	line-height: 25px;
+	letter-spacing: -.3px;
+}
+
+img {
+	transition:all .5s;
+	max-width: 100%;
+	height: auto;
+}
+
+/* content */
+
+main ol li, 
+main ul li {
+	list-style-position: inside;
+    line-height: 25px;
+    margin-bottom: 9px;
+}
+
+main ol, 
+main ul {
+	margin: 0;
+	
+}
+
+ 
+.btnbx {
+    opacity: 0;	
+}
+
+.dbtn .mText:last-child {
+    display: none;
+}
+ 
+.dbtn {
+    font-weight: normal;
+    font-size: 14.67px;
+    padding: 6px 13px 4px;
+    -webkit-transition: all .5s;
+    -moz-transition: all .5s;
+    -o-transition: all .5s;
+    transition: all .5s;
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    z-index: 9; 
+    text-transform: uppercase;
+    font-family: 'Roboto-Bold';
+    background: #f26c4f;
+    border: 1px solid #f26c4f;
+    color: #ffffff;
+}
+   
+.dbtn:after {
+    content: '';
+    display: inline-block;
+    position: absolute;
+    height: 0%;
+    left: 50%;
+    top: 50%;
+    width: 150%;
+    z-index: -1;
+    -webkit-transition: all .5s;
+    -moz-transition: all .5s;
+    -o-transition: all .5s;
+    transition: all .5s;
+    background: #88d14f;
+    transform: translateX(-50%) translateY(-50%) rotate(25deg);
+}
+ 
+.dbtn:hover:after {
+    height: 450%;
+}
+.requestWrap form button.btnbx.dbtn:hover,
+.footer .buttonBox1 .dbtn:hover,
+.dbtn:hover {
+	border-color: #88d14f;
+}
+
+.page-loaded .btnbx {   
+    opacity: 1;
+}
+
+/* 
+============================================================================================================
+============================================================================================================
+
+                                    THEME STYLE RESPONSIVE CSS START
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 
+sm .container {max-width: 540px;}
+md .container {max-width: 720px;} 
+lg .container {max-width: 960px;} 
+xl .container {max-width: 1140px;} 
+xxl .container {max-width: 1320px;} 
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+*/
+
+/* Laptop screen */
+@media (min-width: 992px) and (max-width: 1440px) { 
+
+	
+}
+
+   
+/* Portrait tablet to landscape and desktop */
+@media (min-width: 768px) and (max-width: 991px) { 
+	
+	
+
+}
+
+     
+/* Landscape phone to portrait tablet */
+@media (min-width: 576px) and (max-width: 767px) { 
+	
+}
+
+/* Landscape phones and down */
+@media (max-width: 767px) { 
+
+	
+
+}
+     
+/* Landscape phones and down */
+@media (max-width: 575px) { 
+
+	
+}
